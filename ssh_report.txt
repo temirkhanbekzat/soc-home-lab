@@ -1,0 +1,8 @@
+SSH Failed Login Report (2026-12-14 15:29:59)
+Suspicious threshold: >= 5 failed attempts
+
+=== By IP ===
+192.168.64.3 | attempts: 7 | status: SUSPICIOUS
+
+=== By User ===
+bekzat | attempts: 7

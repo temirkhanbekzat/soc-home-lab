@@ -1,0 +1,16 @@
+Dec 14 15:05:01 ubuntu-linux sshd[3658]: Server listening on 0.0.0.0 port 22.
+Dec 14 15:05:01 ubuntu-linux sshd[3658]: Server listening on :: port 22.
+Dec 14 15:06:43 ubuntu-linux sshd[3659]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.3  user=bekzat
+Dec 14 15:06:45 ubuntu-linux sshd[3659]: Failed password for bekzat from 192.168.64.3 port 36370 ssh2
+Dec 14 15:21:43 ubuntu-linux sshd[3830]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.3  user=bekzat
+Dec 14 15:21:45 ubuntu-linux sshd[3830]: Failed password for bekzat from 192.168.64.3 port 56988 ssh2
+Dec 14 15:21:49 ubuntu-linux sshd[3830]: Failed password for bekzat from 192.168.64.3 port 56988 ssh2
+Dec 14 15:21:56 ubuntu-linux sshd[3830]: Failed password for bekzat from 192.168.64.3 port 56988 ssh2
+Dec 14 15:21:56 ubuntu-linux sshd[3830]: Connection closed by authenticating user bekzat 192.168.64.3 port 56988 [preauth]
+Dec 14 15:21:56 ubuntu-linux sshd[3830]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.3  user=bekzat
+Dec 14 15:22:05 ubuntu-linux sshd[3832]: pam_unix(sshd:auth): authentication failure; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.3  user=bekzat
+Dec 14 15:22:07 ubuntu-linux sshd[3832]: Failed password for bekzat from 192.168.64.3 port 51082 ssh2
+Dec 14 15:22:11 ubuntu-linux sshd[3832]: Failed password for bekzat from 192.168.64.3 port 51082 ssh2
+Dec 14 15:22:17 ubuntu-linux sshd[3832]: Failed password for bekzat from 192.168.64.3 port 51082 ssh2
+Dec 14 15:22:19 ubuntu-linux sshd[3832]: Connection closed by authenticating user bekzat 192.168.64.3 port 51082 [preauth]
+Dec 14 15:22:19 ubuntu-linux sshd[3832]: PAM 2 more authentication failures; logname= uid=0 euid=0 tty=ssh ruser= rhost=192.168.64.3  user=bekzat
